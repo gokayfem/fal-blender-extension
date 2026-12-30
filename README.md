@@ -98,3 +98,25 @@ H3 tests mock HTTP and do not spend API credits. Install the extension dependenc
 Research fork and demo by [Gokay](https://github.com/gokayfem), developed with GPT-6 Astra. H3 Max generation on [fal](https://fal.ai). Instrumental music: ElevenLabs Music via fal. Upstream extension by Benjamin Paine and Features and Labels, Inc.
 
 Code retains **[GPL-3.0-or-later](LICENSE)** and upstream copyright notices. Hosted services and generated media remain subject to their respective terms; the code license does not grant model access. [Media provenance](assets/demo/README.md).
+
+## Citing this fork
+
+For the original work, please cite [fal-ai/fal-blender-extension](https://github.com/fal-ai/fal-blender-extension) and follow its citation instructions. Use the entry below to identify this fork.
+
+Fork maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2026falblenderextension,
+  author       = {{fal-ai/fal-blender-extension contributors} and Gökay Aydoğan},
+  title        = {{fal-blender-extension (gokayfem fork of fal-ai/fal-blender-extension)}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/gokayfem/fal-blender-extension}},
+  note         = {GitHub fork of fal-ai/fal-blender-extension, maintained by gokayfem},
+  url          = {https://github.com/gokayfem/fal-blender-extension}
+}
+```
+
+</details>
